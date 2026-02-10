@@ -1,0 +1,7 @@
+{
+  "name": "Rudahigwa Smart Plumbing",
+  "description": "A modern, professional, and mobile-friendly web application for Rudahigwa Smart Plumbing in Kigali. Features online booking, 24/7 emergency contact, and an AI-powered plumbing assistant.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
